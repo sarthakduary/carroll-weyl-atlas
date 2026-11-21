@@ -95,8 +95,6 @@ h1 em { display: block; font-weight: 400; color: #c5e1cc; }
 .scope h3, .companions > h3 { font-size: 1rem; }
 .scope .checked { margin-top: 1rem; font-size: .89rem; }
 .scope h3 { margin-top: 1.6rem; }
-.author-links { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem 1rem; padding: .4rem 0 0; font-size: .94rem; }
-.author-links a { color: var(--accent); }
 .companions article { padding: .8rem 0 1rem; border-top: 1px solid #b4c6ba; }
 .companions article:first-of-type { margin-top: .65rem; }
 .companions h4 { margin-block: .24rem; font: 1.4rem/1.2 var(--serif); letter-spacing: -.025em; }
