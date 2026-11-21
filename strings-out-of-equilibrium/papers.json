@@ -1,0 +1,597 @@
+[
+  {
+    "id": "2608.25029",
+    "inspire": 3196201,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2026-08-25",
+    "title": "Tropical Open Strings in a Kalb-Ramond Background",
+    "authors": [
+      "Sarthak Duary",
+      "Vi Hong",
+      "Sourav Maji"
+    ],
+    "topic": "Tropical strings",
+    "summary": "A constant Kalb–Ramond field changes the phase space of tropical open strings. At a critical field strength a constraint appears, so the critical theory requires its own quantization."
+  },
+  {
+    "id": "2606.17919",
+    "inspire": 3169272,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2026-06-16",
+    "title": "Holographic Schwinger-Keldysh effective action for heavy quarks in confinement and deconfinement phases",
+    "authors": [
+      "Shin Nakamura",
+      "Daichi Takeda"
+    ],
+    "topic": "Real-time probes",
+    "summary": "Constructs Schwinger–Keldysh effective actions for a heavy quark pair in a confining geometry and for a driven quark in a deconfined plasma. Hanging and trailing strings realize the two probes."
+  },
+  {
+    "id": "2606.17909",
+    "inspire": 3169224,
+    "journal": "JHEP 08 (2026) 206",
+    "doi": "10.1007/JHEP08(2026)206",
+    "categories": [
+      "hep-th",
+      "cond-mat.stat-mech",
+      "quant-ph"
+    ],
+    "date": "2026-06-16",
+    "title": "A Lindbladian for holographic Brownian motion",
+    "authors": [
+      "Daichi Takeda"
+    ],
+    "topic": "Real-time probes",
+    "summary": "Derives a high-temperature Lindblad equation for the endpoint of a trailing string. The reduced density matrix describes how the heavy probe loses coherence and relaxes."
+  },
+  {
+    "id": "2605.06497",
+    "inspire": 3152728,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th",
+      "hep-ph"
+    ],
+    "date": "2026-05-07",
+    "title": "The Hagedorn Temperature as a Nonequilibrium Dynamical Bottleneck in String Thermodynamics",
+    "authors": [
+      "Cesar Damian",
+      "Oscar Loaiza-Brito"
+    ],
+    "topic": "String thermodynamics",
+    "summary": "Treats inverse temperature as an evolving property of a string ensemble. In a steepest-entropy-ascent model, the dynamics slows near the Hagedorn temperature."
+  },
+  {
+    "id": "2507.23072",
+    "inspire": 2955864,
+    "journal": "JHEP 07 (2026) 064",
+    "doi": "10.1007/JHEP07(2026)064",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2025-07-30",
+    "title": "Nil-Equivariant Tropological Sigma Models on Filtered Geometries",
+    "authors": [
+      "Emil Albrychiewicz",
+      "Andrés Franco Valiente",
+      "Christopher Stites"
+    ],
+    "topic": "Tropical strings",
+    "summary": "Studies four-dimensional target geometries for tropological sigma models and introduces a nilpotent symmetry on filtered targets. The examples extend the range of spaces these worldsheets can probe."
+  },
+  {
+    "id": "2504.21295",
+    "inspire": 2916940,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2025-04-30",
+    "title": "Notes on the Quantization of Tropological Yang Mills Theory",
+    "authors": [
+      "Emil Albrychiewicz",
+      "Andrés Franco Valiente",
+      "Viola Zixin Zhao"
+    ],
+    "topic": "Geometric foundations",
+    "summary": "Quantizes two-dimensional tropological Yang–Mills theory and relates its path integral to a matrix integral. This gives an exactly tractable gauge theory on a foliated surface."
+  },
+  {
+    "id": "2503.15856",
+    "inspire": 2902218,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2025-03-20",
+    "title": "Tropical BF Theory and Tropical Limits of TQFTs",
+    "authors": [
+      "Emil Albrychiewicz",
+      "Andrés Franco Valiente"
+    ],
+    "topic": "Geometric foundations",
+    "summary": "Tropicalizes two-dimensional BF theory and studies gauge fields on foliated surfaces. It provides a field-theory example of the geometric limit used in tropical sigma models."
+  },
+  {
+    "id": "2503.04145",
+    "inspire": 2897428,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2025-03-06",
+    "title": "Tropical Limits of Dirac Operators",
+    "authors": [
+      "Emil Albrychiewicz",
+      "Andrés Franco Valiente",
+      "Vi Hong"
+    ],
+    "topic": "Geometric foundations",
+    "summary": "Constructs Dirac operators on foliated surfaces by taking square roots of tropical Laplacians. The resulting degenerate Clifford algebra supplies a way to describe spinors in tropical worldsheet geometry."
+  },
+  {
+    "id": "2502.19246",
+    "inspire": 2894921,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2025-02-26",
+    "title": "A Tropical Look at Coisotropic Branes and Quantization",
+    "authors": [
+      "Emil Albrychiewicz",
+      "Andrés Franco Valiente",
+      "Vi Hong"
+    ],
+    "topic": "Tropical strings",
+    "summary": "Constructs tropical versions of Lagrangian and coisotropic branes and uses strings stretching between them to study quantization of a symplectic manifold."
+  },
+  {
+    "id": "2501.06289",
+    "inspire": 2867828,
+    "journal": "JHEP 07 (2025) 013",
+    "doi": "10.1007/JHEP07(2025)013",
+    "categories": [
+      "hep-ph",
+      "hep-th",
+      "nucl-th"
+    ],
+    "date": "2025-01-10",
+    "title": "Dynamics of Heavy Quarks in Strongly Coupled N=4 SYM Plasma",
+    "authors": [
+      "Krishna Rajagopal",
+      "Bruno Scheihing-Hitschfeld",
+      "Urs Achim Wiedemann"
+    ],
+    "topic": "Real-time probes",
+    "summary": "Uses a real-time string path integral for a Wilson loop to determine the probability distribution of momentum transferred to a heavy quark. Higher moments describe fluctuations beyond Gaussian noise."
+  },
+  {
+    "id": "2412.12337",
+    "inspire": 2860440,
+    "journal": "JHEP 06 (2025) 012",
+    "doi": "10.1007/JHEP06(2025)012",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2024-12-16",
+    "title": "Tropical Branes",
+    "authors": [
+      "Emil Albrychiewicz",
+      "Andrés Franco Valiente",
+      "Vi Hong"
+    ],
+    "topic": "Tropical strings",
+    "summary": "Quantizes open strings in the tropological sigma model with boundary conditions that define tropical branes. The solutions give a tower of states whose masses grow along the tower."
+  },
+  {
+    "id": "2410.07350",
+    "inspire": 2838961,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th",
+      "astro-ph.CO",
+      "hep-ph"
+    ],
+    "date": "2024-10-09",
+    "title": "Gravitational Waves from the Hagedorn Phase",
+    "authors": [
+      "Gonzalo Villa"
+    ],
+    "topic": "String thermodynamics",
+    "summary": "This conference contribution illustrates the Boltzmann approach with a solvable model of relaxation, then explains how a Hagedorn phase can source gravitational waves.",
+    "type": "Proceedings"
+  },
+  {
+    "id": "2408.13803",
+    "inspire": 2821768,
+    "journal": "JHEP 12 (2024) 174",
+    "doi": "10.1007/JHEP12(2024)174",
+    "categories": [
+      "hep-th",
+      "astro-ph.CO",
+      "hep-ph"
+    ],
+    "date": "2024-08-25",
+    "title": "Gravitational Waves from High Temperature Strings",
+    "authors": [
+      "Andrew R. Frey",
+      "Ratul Mahanta",
+      "Anshuman Maharana",
+      "Fernando Quevedo",
+      "Gonzalo Villa"
+    ],
+    "topic": "String thermodynamics",
+    "summary": "Compares the interaction rates of highly excited strings with the rate of cosmological expansion. The authors use this competition to assess equilibration and predict a gravitational-wave signal."
+  },
+  {
+    "id": "2311.10565",
+    "inspire": 2724046,
+    "journal": "JHEP 07 (2024) 102",
+    "doi": "10.1007/JHEP07(2024)102",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2023-11-17",
+    "title": "Worldsheet Formalism for Decoupling Limits in String Theory",
+    "authors": [
+      "Joaquim Gomis",
+      "Ziqi Yan"
+    ],
+    "topic": "Geometric foundations",
+    "summary": "Studies a critical type-IIA limit related to matrix theory. In section 2.6, a two-coordinate truncation of the bosonic action reproduces the tropological sigma model up to a boundary term."
+  },
+  {
+    "id": "2311.00745",
+    "inspire": 2717876,
+    "journal": "JHEP 06 (2024) 135",
+    "doi": "10.1007/JHEP06(2024)135",
+    "categories": [
+      "hep-th",
+      "math-ph",
+      "math.AG",
+      "math.DG",
+      "math.MP"
+    ],
+    "date": "2023-11-01",
+    "title": "Tropological Sigma Models",
+    "authors": [
+      "Emil Albrychiewicz",
+      "Kai-Isaak Ellers",
+      "Andrés Franco Valiente",
+      "Petr Hořava"
+    ],
+    "topic": "Tropical strings",
+    "summary": "Takes the tropical limit of the topological A-model’s localization equations. A foliation organizes the resulting worldsheet and suggests a geometry for the turnaround region of a real-time contour."
+  },
+  {
+    "id": "2310.11494",
+    "inspire": 2712213,
+    "journal": "JHEP 03 (2024) 112",
+    "doi": "10.1007/JHEP03(2024)112",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2023-10-17",
+    "title": "String Thermodynamics In and Out of Equilibrium: Boltzmann Equations and Random Walks",
+    "authors": [
+      "Andrew R. Frey",
+      "Ratul Mahanta",
+      "Anshuman Maharana",
+      "Francesco Muia",
+      "Fernando Quevedo",
+      "Gonzalo Villa"
+    ],
+    "topic": "String thermodynamics",
+    "summary": "Derives Boltzmann equations for long open and closed strings near the Hagedorn temperature. String splitting and joining set the rate at which a perturbed length distribution returns to equilibrium."
+  },
+  {
+    "id": "2309.11567",
+    "inspire": 2700960,
+    "journal": "Phys. Rev. D 110 (2024) 106012",
+    "doi": "10.1103/PhysRevD.110.106012",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2023-09-20",
+    "title": "Hagedorn behavior of the superstring propagating in a cosmological time dependent background",
+    "authors": [
+      "Daniel Luiz Nedel"
+    ],
+    "topic": "String thermodynamics",
+    "summary": "Quantizes the type-IIB superstring in a time-dependent plane wave with a lightlike dilaton. An invariant density matrix gives a Hagedorn temperature that depends on the thermalization time."
+  },
+  {
+    "id": "2210.02274",
+    "inspire": 2160565,
+    "journal": "Phys. Rev. D 106 (2022) 086014",
+    "doi": "10.1103/PhysRevD.106.086014",
+    "categories": [
+      "hep-th",
+      "hep-ph"
+    ],
+    "date": "2022-10-05",
+    "title": "Nonlinear effective dynamics of Brownian particle in magnetized plasma",
+    "authors": [
+      "Yanyan Bu",
+      "Biye Zhang",
+      "Jingbo Zhang"
+    ],
+    "topic": "Real-time probes",
+    "summary": "Uses an open string in a magnetized black-brane geometry to compute nonlinear fluctuations of a heavy probe. The magnetic field distinguishes motion along and across the field."
+  },
+  {
+    "id": "2108.10060",
+    "inspire": 1909223,
+    "journal": "Phys. Rev. D 104 (2021) 086002",
+    "doi": "10.1103/PhysRevD.104.086002",
+    "categories": [
+      "hep-th",
+      "hep-ph"
+    ],
+    "date": "2021-08-23",
+    "title": "Schwinger-Keldysh effective action for relativistic Brownian particle in AdS-CFT",
+    "authors": [
+      "Yanyan Bu",
+      "Biye Zhang"
+    ],
+    "topic": "Real-time probes",
+    "summary": "Expands a trailing string about the trajectory of a quark driven through a plasma. Its cubic fluctuations determine terms in the real-time effective action beyond the usual Gaussian noise."
+  },
+  {
+    "id": "2104.07233",
+    "inspire": 1858436,
+    "journal": "JHEP 10 (2022) 195",
+    "doi": "10.1007/JHEP10(2022)195",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2021-04-15",
+    "title": "Stringy ER=EPR",
+    "authors": [
+      "Daniel L. Jafferis",
+      "Elliot Schneider"
+    ],
+    "topic": "Worldsheet expansion",
+    "summary": "Uses string theory on a black hole and its dual description to study the thermofield-double state. Target-space Schwinger–Keldysh contours enter the construction of its real-time string amplitudes."
+  },
+  {
+    "id": "2010.10671",
+    "inspire": 1824345,
+    "journal": "Phys. Rev. D 106 (2022) 106014",
+    "doi": "10.1103/PhysRevD.106.106014",
+    "categories": [
+      "hep-th",
+      "cond-mat.other",
+      "hep-ph",
+      "math-ph",
+      "math.MP",
+      "quant-ph"
+    ],
+    "date": "2020-10-20",
+    "title": "Keldysh Rotation in the Large-N Expansion and String Theory Out of Equilibrium",
+    "authors": [
+      "Petr Hořava",
+      "Christopher J. Mogni"
+    ],
+    "topic": "Worldsheet expansion",
+    "summary": "Rotating the forward and backward fields to their classical and quantum combinations reorganizes the diagrams. Each resulting region of the worldsheet has an independent genus expansion."
+  },
+  {
+    "id": "2009.03940",
+    "inspire": 1815828,
+    "journal": "Phys. Rev. Lett. 125 (2020) 261602",
+    "doi": "10.1103/PhysRevLett.125.261602",
+    "categories": [
+      "hep-th",
+      "astro-ph.CO",
+      "cond-mat.other",
+      "gr-qc",
+      "hep-ph"
+    ],
+    "date": "2020-09-08",
+    "title": "String Perturbation Theory on the Schwinger-Keldysh Time Contour",
+    "authors": [
+      "Petr Hořava",
+      "Christopher J. Mogni"
+    ],
+    "topic": "Worldsheet expansion",
+    "summary": "A short account of how the forward and backward histories of a matrix system become regions of a string worldsheet. The region where the contour turns around carries its own sum over topologies."
+  },
+  {
+    "id": "2008.11685",
+    "inspire": 1813384,
+    "journal": "Phys. Rev. D 106 (2022) 106013",
+    "doi": "10.1103/PhysRevD.106.106013",
+    "categories": [
+      "hep-th",
+      "astro-ph.CO",
+      "cond-mat.other",
+      "hep-ph",
+      "math-ph",
+      "math.MP"
+    ],
+    "date": "2020-08-26",
+    "title": "Large-N Expansion and String Theory Out of Equilibrium",
+    "authors": [
+      "Petr Hořava",
+      "Christopher J. Mogni"
+    ],
+    "topic": "Worldsheet expansion",
+    "summary": "Follows ribbon diagrams around a closed time contour and resolves each worldsheet into forward, backward, and joining regions. The construction extends to thermal contours and to open or unoriented strings."
+  },
+  {
+    "id": "2005.09040",
+    "inspire": 1796979,
+    "journal": "JHEP 07 (2020) 102",
+    "doi": "10.1007/JHEP07(2020)102",
+    "categories": [
+      "hep-th",
+      "gr-qc"
+    ],
+    "date": "2020-05-18",
+    "title": "Left/right entanglement and thermalization of time dependent plane wave Green-Schwarz superstring",
+    "authors": [
+      "Dáfni F. Z. Marchioro",
+      "Daniel Luiz Nedel"
+    ],
+    "topic": "Time-dependent strings",
+    "summary": "Uses a time-dependent Bogoliubov transformation to follow the two sets of oscillator modes in a plane-wave superstring. Tracing over one set gives a thermal distribution near a null singularity."
+  },
+  {
+    "id": "1906.07762",
+    "inspire": 1740469,
+    "journal": "JHEP 01 (2020) 165",
+    "doi": "10.1007/JHEP01(2020)165",
+    "categories": [
+      "hep-th",
+      "cond-mat.stat-mech",
+      "nucl-th"
+    ],
+    "date": "2019-06-18",
+    "title": "Nonlinear Langevin dynamics via holography",
+    "authors": [
+      "Bidisha Chakrabarty",
+      "Joydeep Chakravarty",
+      "Soumyadeep Chaudhuri",
+      "Chandan Jana",
+      "R. Loganayagam",
+      "Akhil Sivakumar"
+    ],
+    "topic": "Real-time probes",
+    "summary": "Evaluates the Nambu–Goto action on a doubled string worldsheet to obtain the heavy quark’s influence functional. This gives nonlinear relations between fluctuations and dissipation."
+  },
+  {
+    "id": "1701.05582",
+    "inspire": 1510083,
+    "journal": "Adv. High Energy Phys. 2017 (2017) 3706870",
+    "doi": "10.1155/2017/3706870",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2017-01-19",
+    "title": "Nonequilibrium dynamics of the σ-model modes on the de Sitter space",
+    "authors": [
+      "Ion V. Vancea"
+    ],
+    "topic": "Time-dependent strings",
+    "summary": "Follows left- and right-moving modes of a two-dimensional sigma model in a de Sitter target. Thermal doubling yields time-dependent occupation numbers and propagators."
+  },
+  {
+    "id": "1309.3551",
+    "inspire": 1254075,
+    "journal": "Ann. Henri Poincaré 18 (2017) 2199–2249",
+    "doi": "10.1007/s00023-017-0560-7",
+    "categories": [
+      "hep-th",
+      "math.AG"
+    ],
+    "date": "2013-09-13",
+    "title": "Tropical Amplitudes",
+    "authors": [
+      "Piotr Tourkine"
+    ],
+    "topic": "Geometric foundations",
+    "summary": "Interprets the field-theory limit of closed-string scattering as a tropical limit of worldsheet moduli. The two-loop four-graviton amplitude shows how a Feynman integrand emerges."
+  },
+  {
+    "id": "1301.6368",
+    "inspire": 1216550,
+    "journal": "Int. J. Mod. Phys. A 28 (2013) 1330009",
+    "doi": "10.1142/S0217751X13300093",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2013-01-27",
+    "title": "On non-equilibrium physics and string theory",
+    "authors": [
+      "Nickolas Gray",
+      "Djordje Minic",
+      "Michel Pleimling"
+    ],
+    "topic": "Geometric foundations",
+    "summary": "This review surveys connections between string theory and non-equilibrium physics, including gravitational descriptions of aging and fluctuation relations. It provides historical context for real-time approaches.",
+    "type": "Review"
+  },
+  {
+    "id": "1112.4389",
+    "inspire": 1082026,
+    "journal": "Nucl. Phys. B 859 (2012) 269–287",
+    "doi": "10.1016/j.nuclphysb.2012.02.005",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "2011-12-19",
+    "title": "Nonequilibrium dynamics of strings in time-dependent plane wave backgrounds",
+    "authors": [
+      "R. Nardi",
+      "I. V. Vancea"
+    ],
+    "topic": "Time-dependent strings",
+    "summary": "Constructs non-equilibrium thermal string oscillators in a time-dependent plane wave. The authors derive the Hamiltonian and a leading two-point function near the background singularity."
+  },
+  {
+    "id": "hep-th/9707167",
+    "inspire": 446106,
+    "journal": "Phys. Lett. B 413 (1997) 303–310",
+    "doi": "10.1016/S0370-2693(97)01105-2",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "1997-07-18",
+    "title": "Strings and D-Branes at High Temperature",
+    "authors": [
+      "Sangmin Lee",
+      "Larus Thorlacius"
+    ],
+    "topic": "String thermodynamics",
+    "summary": "Couples kinetic equations for open and closed strings in a gas of D-branes. The resulting length distributions show how the open-string sector can dominate at high temperature."
+  },
+  {
+    "id": "hep-th/9408134",
+    "inspire": 375912,
+    "journal": "Phys. Rev. D 51 (1995) 665–670",
+    "doi": "10.1103/PhysRevD.51.665",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "1994-08-24",
+    "title": "Hot String Soup",
+    "authors": [
+      "D. A. Lowe",
+      "L. Thorlacius"
+    ],
+    "topic": "String thermodynamics",
+    "summary": "Models a gas of long, weakly interacting closed strings above the Hagedorn energy density. A Boltzmann equation for splitting and joining gives an explicit equilibrium length distribution."
+  },
+  {
+    "id": "hep-th/9306090",
+    "inspire": 356031,
+    "journal": "",
+    "doi": "",
+    "categories": [
+      "hep-th"
+    ],
+    "date": "1993-06-18",
+    "title": "Is the Polyakov path integral prescription too restrictive?",
+    "authors": [
+      "Samir D. Mathur"
+    ],
+    "topic": "Worldsheet expansion",
+    "summary": "An early proposal for first-quantized real-time string amplitudes with an initial density matrix. It asks how the worldsheet path integral should encode causal propagation."
+  }
+]
