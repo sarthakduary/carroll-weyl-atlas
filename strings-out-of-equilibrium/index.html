@@ -2,70 +2,100 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#102d32">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
   <meta name="description" content="A research bibliography on string theory out of equilibrium, Schwinger–Keldysh worldsheets, and tropical strings.">
   <title>Strings Out of Equilibrium · Worldsheet Atlas</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="tropical.webp" as="image">
+  <link rel="stylesheet" href="styles.css?v=tropical">
   <script src="app.js" defer></script>
+  <script src="tropical.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#collection">Skip to the papers</a>
-  <header class="mast">
-    <div class="frame navbar">
-      <a class="brand" href="./" aria-label="Worldsheet Atlas home"><svg width="36" height="30" viewBox="0 0 36 30" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M3 9C9 1 17 2 22 8s8 7 11 3M3 14c6-8 14-7 19-1s8 7 11 3M3 19c6-8 14-7 19-1s8 7 11 3M3 24c6-8 14-7 19-1s8 7 11 3"/><path d="M5 7v15m8-18v15m9-11v15m8-9v15" opacity=".7"/></svg>Worldsheet Atlas</a>
-      <nav aria-label="Main navigation"><a href="#collection">Papers</a><a href="#guide">Reading guide</a><a href="#sources">Sources</a></nav>
-    </div>
-    <div class="hero frame">
-      <div class="hero-copy">
-        <p class="hero-category">A string theory bibliography</p>
-        <h1>Strings Out of <em>Equilibrium</em></h1>
-        <p class="standfirst">How does a string worldsheet record the forward and backward histories of a quantum system? Explore the real-time genus expansion and the tropical worldsheet theories being developed alongside it.</p>
-        <a class="primary" href="#collection">Browse the papers</a>
-      </div>
-      <figure class="contour">
-        <svg viewBox="0 0 520 267" role="img" aria-labelledby="contour-title contour-desc">
-          <title id="contour-title">Schwinger–Keldysh closed time contour</title>
-          <desc id="contour-desc">The upper branch runs forward from the initial time to a future turnaround. The lower branch returns to the initial time. The horizontal coordinate is physical time and the vertical spacing separates the branches schematically.</desc>
-          <defs>
-            <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#8cb6ad" stroke-opacity=".12" stroke-width="1"/></pattern>
-            <linearGradient id="branch" x1="0" y1="89" x2="0" y2="181" gradientUnits="userSpaceOnUse"><stop stop-color="#98ddce"/><stop offset=".48" stop-color="#c2d7b3"/><stop offset="1" stop-color="#edbc7f"/></linearGradient>
-            <linearGradient id="fade"><stop stop-color="#102d32"/><stop offset=".13" stop-color="#102d32" stop-opacity="0"/><stop offset=".88" stop-color="#102d32" stop-opacity="0"/><stop offset="1" stop-color="#102d32"/></linearGradient>
-          </defs>
-          <path fill="url(#grid)" d="M0 0h520v267H0z"/><path fill="url(#fade)" d="M0 0h520v267H0z"/>
-          <g fill="none" stroke="#91b0ab" stroke-width="1"><path d="M68 65v170m351-96v96" stroke-dasharray="3 5" opacity=".65"/><path d="M54 231h411m-5-4 5 4-5 4"/></g>
-          <g fill="none" stroke="url(#branch)" stroke-width="3.3"><path d="M68 90H372a45 45 0 0 1 0 90H68"/></g>
-          <g fill="none" stroke="#98ddce" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="m227 81 13 9-13 9"/></g>
-          <g fill="none" stroke="#edbc7f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="m238 171-13 9 13 9"/></g>
-          <circle cx="68" cy="90" r="5" fill="#102d32" stroke="#98ddce" stroke-width="2.5"/><circle cx="68" cy="180" r="5" fill="#102d32" stroke="#edbc7f" stroke-width="2.5"/><circle cx="417" cy="135" r="4.5" fill="#d7d5a1"/>
-          <g font-family="system-ui,sans-serif" font-size="15"><text x="85" y="74" fill="#a4e2d6">Forward branch (+)</text><text x="85" y="164" fill="#efc28d">Backward branch (−)</text><text x="414" y="47" fill="#d7e6e2" text-anchor="middle">Turnaround</text><path d="M414 57v43l3 22" stroke="#94b5af" fill="none"/><text x="66" y="252" fill="#c7d6d4" font-style="italic">t₀</text><text x="468" y="236" fill="#c7d6d4" font-style="italic">t</text></g>
+  <a class="skip-link" href="#collection">Skip to the papers</a>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="wordmark" href="./" aria-label="Worldsheet Atlas home">
+        <svg class="brand-icon" viewBox="0 0 54 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+          <ellipse cx="10" cy="24" rx="6" ry="12" transform="rotate(-9 10 24)"/>
+          <ellipse cx="43" cy="10" rx="4" ry="8" transform="rotate(-28 43 10)"/>
+          <ellipse cx="44" cy="35" rx="4" ry="8" transform="rotate(23 44 35)"/>
+          <path d="M8 12Q27 13 39.5 3M12 36Q28 35 41 42M47 17Q18 23 47 28"/>
+          <path d="M14 20Q26 19 40 10M16 27Q29 28 41 35" opacity=".72"/>
         </svg>
-        <figcaption><span>The Schwinger–Keldysh contour</span> Both histories share the same physical time axis.</figcaption>
-      </figure>
+        Worldsheet Atlas
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#collection">Papers</a>
+        <a href="#guide"><span>Reading </span>guide</a>
+        <a href="#sources">Sources</a>
+      </nav>
     </div>
   </header>
+
   <main>
-  <section class="guide frame" id="guide" aria-labelledby="guide-label">
-    <div class="guide-intro"><p class="section-kicker">Reading guide</p><h2 id="guide-label">Two starting points</h2></div>
-    <div class="guide-paper">
-      <span class="guide-meta">Hořava &amp; Mogni · 2020</span>
-      <h3><a href="https://inspirehep.net/literature/1815828">String Perturbation Theory on the Schwinger-Keldysh Time Contour</a></h3>
-      <p>A short introduction to how the meeting point of the two time branches can carry worldsheet topology of its own.</p>
-    </div>
-    <div class="guide-paper">
-      <span class="guide-meta">Hořava &amp; Mogni · 2020</span>
-      <h3><a href="https://inspirehep.net/literature/1813384">Large-N Expansion and String Theory Out of Equilibrium</a></h3>
-      <p>The detailed construction traces the forward, backward, and joining regions of the worldsheet back to matrix diagrams.</p>
-    </div>
-  </section>
-  <section class="collection frame" id="collection" aria-labelledby="collection-title">
-    <div class="collection-heading"><div><p class="section-kicker">Bibliography</p><h2 id="collection-title">Paper collection</h2></div><span class="coverage"><!-- span:coverage -->1993 – 2026<!-- /span:coverage --></span></div>
-    <form id="tools" hidden role="search">
-      <div class="search-row">
-        <label class="searchbox"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.7"/><path d="m16 16 4.6 4.6"/></svg><span class="sr-only">Search by title, author, or arXiv ID</span><input type="search" id="search" placeholder="Search by title, author, or arXiv ID"></label>
-        <label class="sortbox"><span>Sort</span><select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+    <section class="hero" aria-labelledby="hero-title">
+      <figure class="sky">
+        <div class="model" role="img" aria-label="One closed string splits into two. Rotate with the arrow keys and reset with Home.">
+          <canvas aria-hidden="true"></canvas>
+          <img src="tropical.webp" width="1500" height="1080" alt="" fetchpriority="high">
+        </div>
+        <figcaption>
+          <span id="figure-label">Tropical worldsheet</span>
+          <span class="hint">Drag to rotate</span>
+          <button id="switch-view" type="button" hidden>Show graph</button>
+          <button id="motion" type="button" aria-label="Pause animation" title="Pause animation" hidden>
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path class="pause-symbol" d="M5.6 4h2.8v12H5.6zm6 0h2.8v12h-2.8z"/>
+              <path class="play-symbol" d="M5.5 3l11 7-11 7z"/>
+            </svg>
+          </button>
+        </figcaption>
+      </figure>
+      <div class="shell">
+        <div class="hero-copy">
+          <p class="eyebrow">String theory <span>Bibliography</span></p>
+          <h1 id="hero-title">Strings Out of<br><em>Equilibrium.</em></h1>
+          <p class="hero-description">A guide to real-time string theory, <span>Schwinger–Keldysh</span> worldsheets, and tropical strings.</p>
+          <a class="primary-link" href="#collection">
+            Explore the papers
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg>
+          </a>
+        </div>
       </div>
-      <div class="topics" role="group" aria-label="Filter papers by topic"><!-- topics -->
+    </section>
+
+    <section id="collection" class="collection shell" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div class="collection-heading">
+          <h2 id="collection-title">Paper collection</h2>
+          <p class="collection-meta">
+            <span id="result" role="status" aria-live="polite"><!-- span:result -->32 papers<!-- /span:result --></span>
+            <span><!-- span:coverage -->1993 – 2026<!-- /span:coverage --></span>
+          </p>
+        </div>
+        <a class="text-button" href="papers.json" download aria-label="Download bibliography (JSON)">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+          <span><span>Download </span>JSON</span>
+        </a>
+      </div>
+      <form id="tools" hidden role="search">
+        <div class="search-row">
+          <label class="search-bar">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <span class="sr-only">Search by title, author, or arXiv ID</span>
+            <input id="search" type="search" placeholder="Title, author, arXiv ID, keyword…" autocomplete="off">
+          </label>
+          <label class="sortbox"><span>Sort</span>
+            <select id="sort">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div class="topics" role="group" aria-label="Filter papers by topic"><!-- topics -->
 <button type="button" data-topic="" aria-pressed="true">All papers</button>
 <button type="button" data-topic="Worldsheet expansion" aria-pressed="false">Worldsheet expansion</button>
 <button type="button" data-topic="Tropical strings" aria-pressed="false">Tropical strings</button>
@@ -74,9 +104,8 @@
 <button type="button" data-topic="Time-dependent strings" aria-pressed="false">Time-dependent strings</button>
 <button type="button" data-topic="String thermodynamics" aria-pressed="false">String thermodynamics</button>
 <!-- /topics --></div>
-    </form>
-    <div class="result-row"><span id="result" role="status" aria-live="polite"><!-- span:result -->32 papers<!-- /span:result --></span><a href="papers.json" download>Download bibliography <span>(JSON)</span></a></div>
-    <div class="papers" id="paper-list"><!-- papers -->
+      </form>
+      <div class="papers" id="paper-list"><!-- papers -->
 <article class="paper" id="paper-2608.25029" data-topic="Tropical strings" data-date="2026-08-25">
       <div class="paper-date"><time datetime="2026-08-25">25 Aug 2026</time><span class="paper-id">2608.25029</span></div>
       <div class="paper-text"><div class="paper-topic"><span>Tropical strings</span></div>
@@ -334,12 +363,52 @@
       <div class="paper-links"><a href="https://arxiv.org/abs/hep-th/9306090">arXiv</a> <a href="https://arxiv.org/pdf/hep-th/9306090">PDF</a> <a href="https://inspirehep.net/literature/356031">INSPIRE</a></div>
     </article>
 <!-- /papers --></div>
-    <div id="empty" class="empty" hidden><h3>No matching papers</h3><p>Try another author, title, or arXiv number.</p><button type="button" id="clear">Clear filters</button></div>
+    <div id="empty" class="empty-state" hidden><h3>No matching papers</h3><p>Try another author, title, or arXiv number.</p><button type="button" id="clear" class="primary-link">Clear filters</button></div>
   </section>
+
+    <section id="guide" class="guide" aria-labelledby="guide-label">
+      <div class="shell">
+        <div class="guide-intro">
+          <p class="eyebrow">Reading guide</p>
+          <h2 id="guide-label">Two starting points</h2>
+          <p>How does a string worldsheet record the forward and backward histories of a quantum system?</p>
+          <p>Explore the real-time genus expansion and the tropical worldsheet theories being developed alongside it.</p>
+        </div>
+        <figure class="contour">
+        <svg viewBox="0 0 520 267" role="img" aria-labelledby="contour-title contour-desc">
+          <title id="contour-title">Schwinger–Keldysh closed time contour</title>
+          <desc id="contour-desc">The upper branch runs forward from the initial time to a future turnaround. The lower branch returns to the initial time. The horizontal coordinate is physical time and the vertical spacing separates the branches schematically.</desc>
+          <defs>
+            <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#8cb6ad" stroke-opacity=".12" stroke-width="1"/></pattern>
+            <linearGradient id="branch" x1="0" y1="89" x2="0" y2="181" gradientUnits="userSpaceOnUse"><stop stop-color="#98ddce"/><stop offset=".48" stop-color="#c2d7b3"/><stop offset="1" stop-color="#edbc7f"/></linearGradient>
+            <linearGradient id="fade"><stop stop-color="#090e19"/><stop offset=".13" stop-color="#090e19" stop-opacity="0"/><stop offset=".88" stop-color="#090e19" stop-opacity="0"/><stop offset="1" stop-color="#090e19"/></linearGradient>
+          </defs>
+          <path fill="url(#grid)" d="M0 0h520v267H0z"/><path fill="url(#fade)" d="M0 0h520v267H0z"/>
+          <g fill="none" stroke="#91b0ab" stroke-width="1"><path d="M68 65v170m351-96v96" stroke-dasharray="3 5" opacity=".65"/><path d="M54 231h411m-5-4 5 4-5 4"/></g>
+          <g fill="none" stroke="url(#branch)" stroke-width="3.3"><path d="M68 90H372a45 45 0 0 1 0 90H68"/></g>
+          <g fill="none" stroke="#98ddce" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="m227 81 13 9-13 9"/></g>
+          <g fill="none" stroke="#edbc7f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="m238 171-13 9 13 9"/></g>
+          <circle cx="68" cy="90" r="5" fill="#090e19" stroke="#98ddce" stroke-width="2.5"/><circle cx="68" cy="180" r="5" fill="#090e19" stroke="#edbc7f" stroke-width="2.5"/><circle cx="417" cy="135" r="4.5" fill="#d7d5a1"/>
+          <g font-family="system-ui,sans-serif" font-size="15"><text x="85" y="74" fill="#a4e2d6">Forward branch (+)</text><text x="85" y="164" fill="#efc28d">Backward branch (−)</text><text x="414" y="47" fill="#d7e6e2" text-anchor="middle">Turnaround</text><path d="M414 57v43l3 22" stroke="#94b5af" fill="none"/><text x="66" y="252" fill="#c7d6d4" font-style="italic">t₀</text><text x="468" y="236" fill="#c7d6d4" font-style="italic">t</text></g>
+        </svg>
+        <figcaption><span>The Schwinger–Keldysh contour</span> Both histories share the same physical time axis.</figcaption>
+      </figure>
+        <div class="guide-paper">
+      <span class="guide-meta">Hořava &amp; Mogni · 2020</span>
+      <h3><a href="https://inspirehep.net/literature/1815828">String Perturbation Theory on the Schwinger-Keldysh Time Contour</a></h3>
+      <p>A short introduction to how the meeting point of the two time branches can carry worldsheet topology of its own.</p>
+    </div>
+    <div class="guide-paper">
+      <span class="guide-meta">Hořava &amp; Mogni · 2020</span>
+      <h3><a href="https://inspirehep.net/literature/1813384">Large-N Expansion and String Theory Out of Equilibrium</a></h3>
+      <p>The detailed construction traces the forward, backward, and joining regions of the worldsheet back to matrix diagrams.</p>
+    </div>
+      </div>
+    </section>
   <section id="sources" class="sources" aria-labelledby="sources-title">
-    <div class="frame source-grid">
+    <div class="shell source-grid">
       <div class="scope">
-        <p class="section-kicker">Sources &amp; scope</p><h2 id="sources-title">About the collection</h2>
+        <p class="eyebrow">Sources &amp; scope</p><h2 id="sources-title">About the collection</h2>
         <p>The core bibliography covers the large-<i>N</i> real-time string expansion and tropical sigma models and branes. Selected antecedents and applications cover real-time string probes, time-dependent backgrounds, and string thermodynamics.</p>
         <p>In the large-<i>N</i> expansion, the turnaround of the time contour supports its own worldsheet region. Franco Valiente’s dissertation explores whether the foliated worldsheet of the tropical A-model can describe that region. The tropical models also have an independent origin in topological string theory.</p>
         <p class="checked">Literature checked 22 November 2026. Dates refer to first arXiv submissions.</p>
@@ -351,6 +420,18 @@
     </div>
   </section>
   </main>
-  <footer class="frame footer"><a href="./">Worldsheet Atlas</a><a href="#collection">Back to the papers</a></footer>
+  <footer class="shell">
+      <a class="wordmark" href="./" aria-label="Worldsheet Atlas home">
+        <svg class="brand-icon" viewBox="0 0 54 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+          <ellipse cx="10" cy="24" rx="6" ry="12" transform="rotate(-9 10 24)"/>
+          <ellipse cx="43" cy="10" rx="4" ry="8" transform="rotate(-28 43 10)"/>
+          <ellipse cx="44" cy="35" rx="4" ry="8" transform="rotate(23 44 35)"/>
+          <path d="M8 12Q27 13 39.5 3M12 36Q28 35 41 42M47 17Q18 23 47 28"/>
+          <path d="M14 20Q26 19 40 10M16 27Q29 28 41 35" opacity=".72"/>
+        </svg>
+        Worldsheet Atlas
+      </a>
+      <a href="#collection">Back to the papers <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>
