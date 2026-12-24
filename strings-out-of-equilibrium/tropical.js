@@ -1,7 +1,8 @@
 'use strict';
 
 (() => {
-  const canvas = document.querySelector('.model canvas');
+  const preview = document.currentScript.dataset.preview;
+  const canvas = preview ? document.getElementById(preview) : document.querySelector('.model canvas');
   const context = canvas.getContext('2d', { alpha: false });
   if (!context) return;
 
@@ -246,10 +247,23 @@
     }
   }
 
-  // Playback
-
   const model = canvas.parentElement;
   const poster = model.querySelector('img');
+
+  function drawFrame(elapsed, yawOffset, pitchOffset, collapse = 0) {
+    const yaw = -0.55 + yawOffset + 0.11 * Math.sin(elapsed * 0.29);
+    const pitch = 0.12 + pitchOffset + 0.20 * Math.sin(elapsed * 0.34);
+    const eased = collapse * collapse * (3 - 2 * collapse);
+    render(elapsed, yaw, pitch, -0.09 + 0.075 * Math.sin(elapsed * 0.22), eased);
+    poster.hidden = true;
+  }
+
+  if (preview) {
+    window.registerAtlasPreview(canvas, (time, x, y) => drawFrame(time, x * .53, y * .38));
+    return;
+  }
+
+  // Playback
   const switchView = document.getElementById('switch-view');
   const caption = document.getElementById('figure-label');
   const motion = document.getElementById('motion');
@@ -266,11 +280,7 @@
   let graph = false;
 
   function paint() {
-    const yaw = -0.55 + yawOffset + 0.11 * Math.sin(elapsed * 0.29);
-    const pitch = 0.12 + pitchOffset + 0.20 * Math.sin(elapsed * 0.34);
-    const eased = collapse * collapse * (3 - 2 * collapse);
-    render(elapsed, yaw, pitch, -0.09 + 0.075 * Math.sin(elapsed * 0.22), eased);
-    poster.hidden = true;
+    drawFrame(elapsed, yawOffset, pitchOffset, collapse);
   }
 
   function animate(now) {

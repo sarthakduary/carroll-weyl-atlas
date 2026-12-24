@@ -1,7 +1,8 @@
 'use strict';
 
 (() => {
-  const canvas = document.querySelector('.model canvas');
+  const preview = document.currentScript.dataset.preview;
+  const canvas = preview ? document.getElementById(preview) : document.querySelector('.model canvas');
   const context = canvas.getContext('2d', { alpha: false });
   if (!context) return;
 
@@ -193,9 +194,22 @@
     arc(start, time, '#fffbe6', 1.4, strength);
   }
 
-  // Playback
   const model = canvas.parentElement;
   const poster = model.querySelector('img');
+
+  function drawFrame(elapsed, yawOffset, pitchOffset) {
+    const yaw = -0.12 + yawOffset + 0.39 * Math.sin(elapsed * 0.18);
+    const pitch = 0.11 + pitchOffset + 0.14 * Math.sin(elapsed * 0.31);
+    render(elapsed, yaw, pitch, -0.24 + 0.06 * Math.sin(elapsed * 0.23));
+    poster.hidden = true;
+  }
+
+  if (preview) {
+    window.registerAtlasPreview(canvas, (time, x, y) => drawFrame(time, x * .53, y * .38));
+    return;
+  }
+
+  // Playback
   const motion = document.getElementById('motion');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let paused = reduced.matches;
@@ -208,10 +222,7 @@
   let drag = null;
 
   function paint() {
-    const yaw = -0.12 + yawOffset + 0.39 * Math.sin(elapsed * 0.18);
-    const pitch = 0.11 + pitchOffset + 0.14 * Math.sin(elapsed * 0.31);
-    render(elapsed, yaw, pitch, -0.24 + 0.06 * Math.sin(elapsed * 0.23));
-    poster.hidden = true;
+    drawFrame(elapsed, yawOffset, pitchOffset);
   }
 
   function animate(now) {
