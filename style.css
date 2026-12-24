@@ -68,6 +68,12 @@ button, a, summary { transition: color .2s, background .2s, border-color .2s, tr
 nav { gap: clamp(24px, 3vw, 50px); font-size: 15px; font-weight: 500; }
 nav a { padding-block: 9px; }
 nav a:hover { color: var(--gold); }
+.all-atlases { display: flex; align-items: center; gap: 8px; }
+.all-atlases svg { color: var(--gold); }
+@media (max-width: 860px) {
+  .all-atlases span { display: none; }
+  .all-atlases { justify-content: center; min-width: 28px; }
+}
 .source-link { gap: 9px; border: 1px solid #ffffff52; padding: 8px 18px; border-radius: 30px; }
 .source-link:hover { border-color: var(--gold); background: #f6d39f0d; }
 .hero {
@@ -400,6 +406,18 @@ textarea { width: 100%; min-height: 250px; resize: vertical; padding: 12px; font
   .hint { padding-left: 9px; }
   .selects select { font-size: 12px; }
   .paper-links > * { padding-inline: 10px; }
+}
+@media (max-width: 460px) {
+  .masthead nav { gap: 9px; font-size: 12px; }
+  .masthead .wordmark { font-size: 20px; gap: 4px; }
+  .masthead .brand-icon { width: 28px; }
+}
+@media (max-width: 395px) {
+  .masthead .brand-icon { display: none; }
+}
+@media (max-width: 370px) {
+  .masthead .wordmark { font-size: 17px; }
+  .masthead nav { gap: 6px; font-size: 11px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
