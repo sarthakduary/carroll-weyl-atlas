@@ -26,4 +26,4 @@ Keep one entry per arXiv paper, include hep-th papers only, and distinguish each
 
 ## Credits
 
-An independent bibliography, not affiliated with arXiv or INSPIRE. Paper titles, authors, and identifiers link to the original records. Summaries are editorial descriptions. The SVG worldsheet artwork is conceptual, not a physical solution or data plot.
+An independent bibliography, not affiliated with arXiv or INSPIRE. Paper titles, authors, and identifiers link to the original records. Summaries are editorial descriptions. The interactive illustration projects a closed null string and its worldsheet into three spatial dimensions. Drag or use the arrow keys to rotate the view. Press Home with the figure focused to reset the camera.

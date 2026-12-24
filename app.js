@@ -91,9 +91,10 @@
       const topics = [...new Set(papers.flatMap((paper) => paper.topics))].sort((a, b) => a.localeCompare(b));
       els.topics.innerHTML += topics.map((label) => `<button type="button" class="topic-chip" data-topic="${esc(label)}" aria-pressed="false">${esc(label)}</button>`).join('');
       render();
-      // The bibliography changes the height above About after the initial anchor jump.
-      if (window.location.hash === '#about') {
-        document.getElementById('about').scrollIntoView({behavior: 'instant', block: 'start'});
+      // Restore deep links after the bibliography sets the page height.
+      const target = window.location.hash.slice(1);
+      if (target === 'origins' || target === 'about' || target.startsWith('paper-')) {
+        document.getElementById(target)?.scrollIntoView({behavior: 'instant', block: 'start'});
       }
     } catch (error) {
       els.error.hidden = false; els.count.textContent = 'Collection unavailable'; $('#download-bib').disabled = true;
